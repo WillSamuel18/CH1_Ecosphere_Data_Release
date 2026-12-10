@@ -145,7 +145,7 @@ One row per valley bottom with at least one high-confidence pond. The file is as
 | `WIDTH_M_mean` | numeric | Mean stream width | m | NetMap |
 | `DEPTH_M_mean` | numeric | Mean stream depth | m | NetMap |
 | `ELEV_M_mean` | numeric | Mean elevation | m | NetMap |
-| `StrmPow_mean` | numeric | Mean stream power (NetMap estimate) | as provided by NetMap (Falke and Paul 2024) | NetMap |
+| `StrmPow_mean` | numeric | Mean stream power, calculated by NetMap as ρgQS (water density × gravity × discharge × channel gradient) | W/m | NetMap |
 | `MEANANNCMS_mean` | numeric | Mean annual discharge | m³/s | NetMap |
 | `percent_woody_cover` | numeric | Sum of mean percent foliar cover of willow shrubs, alder, birch trees, birch shrubs, white spruce, black spruce, and bog blueberry (10-m foliar cover maps) | % | Nawrocki et al. 2021 |
 | `ConiferTree_2015_MEAN` | numeric | Mean conifer tree top cover, 2015 | % | Macander and Nelson 2022 |
