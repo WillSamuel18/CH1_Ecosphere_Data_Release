@@ -2,3 +2,6 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# Unzipped copy of data/valley_bottoms.zip (too large for GitHub)
+data/valley_bottoms.gpkg
