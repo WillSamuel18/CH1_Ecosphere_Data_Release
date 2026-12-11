@@ -187,7 +187,7 @@ Output of the Arctic grayling passage simulation (paper Methods; Appendix S2), o
 
 ### grayling_observations.csv
 
-One row per Arctic grayling observation in the Alaska Freshwater Fish Inventory (ADF&G AFFID) in the Yukon and Kuskokwim River basins (n = 899), snapped to the nearest NetMap stream reach (Appendix S2).
+One row per Arctic grayling observation in the Yukon and Kuskokwim River basins (n = 899), with gradient and mean annual flow from the NetMap stream reach containing the observation (Appendix S2). Observations are from the Alaska Department of Fish and Game Alaska Freshwater Fish Inventory, as compiled in Falke and Paul (2024).
 
 | Column | Type | Description | Units |
 |---|---|---|---|
@@ -211,5 +211,5 @@ External data used to derive the files above (full citations are in the paper's 
 | Plant functional type top cover, 2015 (30 m) | Vegetation covariates | Macander and Nelson (2022), ABoVE: Modeled Top Cover by Plant Functional Type over Alaska and Yukon, 1985–2020, ORNL DAAC. https://doi.org/10.3334/ORNLDAAC/2032; methods in Macander et al. (2022) |
 | Continuous foliar cover of vegetation for North American Beringia, version 1.0 (10 m) | Percent woody cover | Nawrocki et al. (2021), Zenodo. https://doi.org/10.5281/zenodo.4770218 |
 | National Hydrography Dataset, Watershed Boundary Dataset (HUC12, HUC8) | Tributary sub-basins | USGS (2020). https://www.usgs.gov/national-hydrography/national-hydrography-dataset |
-| Alaska Freshwater Fish Inventory (ADF&G) | Arctic grayling observations (Yukon and Kuskokwim basins) | [citation and access date pending] |
+| Arctic grayling observations (ADF&G Alaska Freshwater Fish Inventory), compiled with NetMap reach attributes | `grayling_observations.csv` | Falke and Paul (2024). https://doi.org/10.5066/P95AV4JO |
 | Fish passage simulation code (J. Paul) | `passage_habitat_by_huc12.csv` | [citation and DOI pending] |
